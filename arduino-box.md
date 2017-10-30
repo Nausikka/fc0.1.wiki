@@ -1,0 +1,4 @@
+30-11-2017
+Now I am in process of tiding up the wires and I have no clue how to do it.
+
+I ordered LCD shield to add on the top of the arduino and it works. However, I don't know how to add the rest of the electronics - The pins working with lcd shield are `LiquidCrystal lcd(8, 9, 4, 5, 6, 7);`
