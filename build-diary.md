@@ -1,5 +1,6 @@
 **27 January 2018** - planted seeds of Lettuce. Used coco coir as medium. Nutrition Canna A&B: A 20ml in 5L of water, B 20ml in 5L of water.
-..
+
+
 **Observation notes**
 
 Reducing the level of water as it the medium seem to be soak
