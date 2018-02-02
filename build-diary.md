@@ -1,4 +1,16 @@
-Welcome to the fc0.1 wiki!
+**27 January 2018** - planted seeds of Lettuce. Used coco coir as medium. Nutrition Canna A&B: A 20ml in 5L of water, B 20ml in 5L of water.
+..
+**Observation notes**
 
-This will be the place where to collect notes and learnings. I will add here stuff randomly and unstructured as it's just first prototype and I don't know myself how things will evolve.
+Reducing the level of water as it the medium seem to be soak
+Watering only one per day seems to be enough for now. 
+Air pump is turned on one (sometime twice) per day for 5 min. One air stone is in the main nutrition container, the other one is in the tray with plants.
+**Lamp**
+
+Not using yet although did some testing and seems to work. 
+To make sure it's working properly I need to do testing during the weekend and mount a camera inside and connect to Raspberry PI to check remotely.
+The other option is to add light sensor which should give me different values when the light on/off. For this I would need to connect the arduino to wifi which 
+..
+
+**1st February** - seed started sprouting 
 
