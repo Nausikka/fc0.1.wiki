@@ -14,4 +14,5 @@ The other option is to add light sensor which should give me different values wh
 ..
 
 **1st February** - seed started sprouting
+
 **21nd Feb** - added 2L of clean water to reservoir. Turning the air pump every morning for cca 5 minute. Turning the pump on for 5 min every other day. Can see the roots coming from the pots.
