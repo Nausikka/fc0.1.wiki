@@ -22,3 +22,5 @@ The other option is to add light sensor which should give me different values wh
 Turning on air pump every morning and evening.
 Fixed the issue with clicking (on/off) of the pump. The problem was in the code, specifically in the library. At the end using http://rinkydinkelectronics.com/library.php?id=73 . 
 Next steps is to control the air pump. The plan is to add it to the relay with lamp. Just need to get the box with two independent switches. Currently the switches for lamp are connected together.
+
+**24th Feb** - added 1L of clean water.
