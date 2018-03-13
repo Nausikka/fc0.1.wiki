@@ -34,7 +34,7 @@ So with MEGA when everything is connected 12V and USB works for a while, then th
 With the same setup when I disconnected the USB the LCD display went **light** things went again crazy....and MEGA IS HOT.
 With UNO I didn't connected LCD. All three devices were running on continuously but the UNO WAS VERY HOT. So I disconnected it concerned it would burn.
 
-**8th March** - Back in MS with Marco trying to figure out what is the problem. After doing multiple tests with Voltage we found out that it's the current which Arduino can't supply as 4relays are taking 480mA plus the LCD.
+**9th March** - Back in MS with Marco trying to figure out what is the problem. After doing multiple tests with Voltage we found out that it's the current which Arduino can't supply as 4relays are taking 480mA plus the LCD.
 12 V Power Supply: I = 2 / (12-5) = 2 / 7 = 285mA too low. That's why the LCD was getting lighter as the voltage was slowly dropping. 
 Currently I am using 7V power supply which can take up to 1A current. We had to do some rewiring as we couldn't find the correct power supplier with right plug but a little bit of soldering did the trick. At this point everything is working well.
 Very Good article about power suppliers for arduino: 
