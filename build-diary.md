@@ -22,5 +22,27 @@ The other option is to add light sensor which should give me different values wh
 Turning on air pump every morning and evening.
 Fixed the issue with clicking (on/off) of the pump. The problem was in the code, specifically in the library. At the end using http://rinkydinkelectronics.com/library.php?id=73 . 
 Next steps is to control the air pump. The plan is to add it to the relay with lamp. Just need to get the box with two independent switches. Currently the switches for lamp are connected together.
+UPDATE: The problem was in the power supplier. Instead of 9V I am using 12V. Seems to be working OK.
 
 **24th Feb** - added 1L of clean water.
+
+**7th March**- reconnecting the power switch box which was used for the lamp only. Now because I want to add air-pump separately controlled by arduino I had to rewire the switch box. Previously the two switch ports were dependent on each other. I found two single switches and laser cut the lid to fit the box. The drawings are in on github in CAD folder > relay box-double switch.dxf
+
+**8th March** - I have connected all three devices: AIR pump, WATER pump and LAMP. The issues with the arduino switching on/off started again and arduino was getting very hot. I tried to use UNO to see if the problem is in the MEGA, but it was the same - VERY HOT. 
+
+So with MEGA when everything is connected 12V and USB works for a while, then things starts  going on and off...and MEGA IS VERY HOT.
+With the same setup when I disconnected the USB the LCD display went **light** things went again crazy....and MEGA IS HOT.
+With UNO I didn't connected LCD. All three devices were running on continuously but the UNO WAS VERY HOT. So I disconnected it concerned it would burn.
+
+**8th March** - Back in MS with Marco trying to figure out what is the problem. After doing multiple tests with Voltage we found out that it's the current which Arduino can't supply as 4relays are taking 480mA plus the LCD.
+12 V Power Supply: I = 2 / (12-5) = 2 / 7 = 285mA too low. That's why the LCD was getting lighter as the voltage was slowly dropping. 
+Currently I am using 7V power supply which can take up to 1A current. We had to do some rewiring as we couldn't find the correct power supplier with right plug but a little bit of soldering did the trick. At this point everything is working well.
+Very Good article about power suppliers for arduino: 
+https://www.open-electronics.org/the-power-of-arduino-this-unknown/
+Nice description on how relay works http://www.circuitbasics.com/setting-up-a-5v-relay-on-the-arduino/.  
+
+**10th March** - I have cleaned the container and trowed away the lettuce as it wasn't doing very well. I had to thin it more as too many seeds were in one pot, but additionally the plants didn't have much strength in the stem. And the nutrition was needed to change (I think). So I cleaned the container with little bleach, rinsed it with clean water. Then added 20ml of Canna A to 5L of water and 20ml of Canna B to 5L of water and mixed it. Then I planted cucumbers, tomatos, broccoli and aubergine. The arduino setup is:
+LAMP form 7am - 6pm
+WATER PUMP at 8:10am for 1 minute (no need adding more water as the coco coir medium can hold the water quite well. I have adjusted the level of the water in the tray do avoid the medium being too wet. Especially at this point were only seeds are there, they don't need that much water).
+AIR PUMP - running for 10 minutes at 8am, 2pm and 7pm. (it's important the roots are having enough air so they don't rotten - I haven't experienced it myself though).
+ 
