@@ -48,4 +48,13 @@ AIR PUMP - running for 10 minutes at 8am, 2pm and 7pm. (it's important the roots
 
 **21 March** Prvy jarny den :)
 It works! So far no issues with electronics. However, this time is the plants which don't seem to cooperate. Only tomatos started sprouting. The rest is still in 'seeds' state. I think issue could be that the growing medium is too wet. At some point the top plastic pot holder fell into the tray so the seeds were having too much water and I've noticed a little condensation on the walls of the box. So the next improvement will be to fix the plastic pot holder on the tray. And potentially introduce simple ventilation system to give more air in. 
+
+Back to wifi module. Managed to get ESP8266 module from AI-thinker running. Generally it should be easy process to get this working. There are good instructions online https://www.hackster.io/Aritro/getting-started-with-esp-nodemcu-using-arduinoide-aa7267 . 
+The part I was struggling was that my Mac couldn't recognise the port and the CP2102 driver from  http://en.doit.am/ didn't work. For me this driver from silicon lab worked: https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers.
+To find out whether mac had recognised the driver go to "system profiler" to USB section.
+
+
+Here is the json file I added to Now for the Arduino IDE:
+Go to Arduino IDE preferences (File/Preferences) and in the "Settings" tab go to the
+"Additional Boards Manager URLs:" field and enter
  
