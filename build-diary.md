@@ -45,4 +45,7 @@ Nice description on how relay works http://www.circuitbasics.com/setting-up-a-5v
 LAMP form 7am - 6pm
 WATER PUMP at 8:10am for 1 minute (no need adding more water as the coco coir medium can hold the water quite well. I have adjusted the level of the water in the tray do avoid the medium being too wet. Especially at this point were only seeds are there, they don't need that much water).
 AIR PUMP - running for 10 minutes at 8am, 2pm and 7pm. (it's important the roots are having enough air so they don't rotten - I haven't experienced it myself though).
+
+**21 March** Prvy jarny den :)
+It works! So far no issues with electronics. However, this time is the plants which don't seem to cooperate. Only tomatos started sprouting. The rest is still in 'seeds' state. I think issue could be that the growing medium is too wet. At some point the top plastic pot holder fell into the tray so the seeds were having too much water and I've noticed a little condensation on the walls of the box. So the next improvement will be to fix the plastic pot holder on the tray. And potentially introduce simple ventilation system to give more air in. 
  
