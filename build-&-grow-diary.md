@@ -58,3 +58,5 @@ Here is the json file I added to Now for the Arduino IDE:
 Go to Arduino IDE preferences (File/Preferences) and in the "Settings" tab go to the
 "Additional Boards Manager URLs:" field and enter
  
+**March 25th**
+Added 1800ml of water (had only 900ml bottle). Plants are coming, tomatoes shoot up like crazy and cucumber is nicely opening, surprisingly broccoli is coming too. The only plant which doesn't seem to come is aubergine. I am playing a bit with the water level in top tray to make sure the pots are not too wet. 
