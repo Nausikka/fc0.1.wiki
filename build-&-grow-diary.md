@@ -60,3 +60,7 @@ Go to Arduino IDE preferences (File/Preferences) and in the "Settings" tab go to
  
 **March 25th**
 Added 1800ml of water (had only 900ml bottle). Plants are coming, tomatoes shoot up like crazy and cucumber is nicely opening, surprisingly broccoli is coming too. The only plant which doesn't seem to come is aubergine. I am playing a bit with the water level in top tray to make sure the pots are not too wet. 
+
+**April 13th**
+After coming back from holiday the plants has grown a lot. So today I have replanted them in the bigger pots with soil. The big tomato has slightly yellow marks on them, this might be due too warm temperature. I've noticed the water is evaporating much slower and there is a condensation in the box (even the cardboard paper is getting wet), so I am going to add small fan (project for this weekend :)
+I have planted new seeds I brought from home: courgette (Cucurbita pepo) and cauliflower (Brassica Oleracea).
