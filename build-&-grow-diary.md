@@ -64,3 +64,10 @@ Added 1800ml of water (had only 900ml bottle). Plants are coming, tomatoes shoot
 **April 13th**
 After coming back from holiday the plants has grown a lot. So today I have replanted them in the bigger pots with soil. The big tomato has slightly yellow marks on them, this might be due too warm temperature. I've noticed the water is evaporating much slower and there is a condensation in the box (even the cardboard paper is getting wet), so I am going to add small fan (project for this weekend :)
 I have planted new seeds I brought from home: courgette (Cucurbita pepo) and cauliflower (Brassica Oleracea).
+
+**3rd May**
+Courgette was replanting outside. It has been growing really fast and big. Cauliflower is very weak and doesn't seem to be surviving, not sure where is the problem. If the seeds should be planted deeper, or they just shoot of too quickly. 
+I planted water melon. All nine pots. Still same nutrition ratio (5l water + 20ml CannaA, 5l water +20ml CannaB, Let the thing running and went off for hiking and backpacking.
+
+**8th May**
+Got back yesterday. Things doesn't seem to grow yet. Flatmate said she had some problems with electricity so she turned it off from the main power. Switched it on this morning, light is on, but didn't check the air. Will do tomorrow morning. 
